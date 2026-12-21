@@ -3,7 +3,7 @@
 
 package:
   name: r-tabpfn
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ee4e5e237e276ec36ce610fafad7ecaaf342b831eea2811566161b9207e42a5c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
